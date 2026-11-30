@@ -177,14 +177,14 @@ apt install unzip
 
 下载对应的系统安装包，x86使用amd64,arm64则用arm64，以下是下载地址：
 
-<https://github.com/SLD-GCB/Horse-UI/releases/tag/HorseUI-v17.0>
+<https://github.com/SLD-GCB/Horse-UI/releases/tag/HorseUI-v27.0>
 
-把下载下来的horseui-1.0.0-skyhorse-rc43-linux-amd64.zip或者horseui-1.0.0-skyhorse-rc43-linux-arm64.zip的压缩包传输进服务器此时需要下载专属客户端
+把下载下来的horseui-1.0.0-skyhorse-rc203-linux-amd64.zip或者horseui-1.0.0-skyhorse-rc203-linux-arm64.zip的压缩包传输进服务器此时需要下载专属客户端
 使用这个链接
 
-<https://github.com/SLD-GCB/HorseBox/releases/tag/HorseBox-10.68_win%26HorseBox-10.64_Android%26HorseBox-10.69_Android>
+<https://github.com/SLD-GCB/HorseBox/releases/tag/HorseBox-10.85_win%26HorseBox-10.87_Android%26HorseBox-10.87_Android>
 
-下载windows端的HorseBox，文件名叫HorseBox-10.68-windows-x64.zip，解压到你任意的位置即可，然后进入软件点击扳手图案
+下载windows端的HorseBox，文件名叫HorseBox-10.85-windows-x64.zip，解压到你任意的位置即可，然后进入软件点击扳手图案
 
 <img width="1697" height="698" alt="image" src="https://github.com/user-attachments/assets/807737a2-e2d2-4238-b86c-83f3a4526b18" />
 
